@@ -1,0 +1,14 @@
+{
+    "name": "Biblioteca-Ciudad",
+    "description": "Sistema de gestión de biblioteca",
+    "type": "project",
+    "require": {
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Core\\": "core/"
+        }
+    }
+}
